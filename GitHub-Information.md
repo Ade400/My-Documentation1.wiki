@@ -1,0 +1,1 @@
+GitHub is a web-hosting service that allows users to contribute to Open Source projects. The service incorporates various features such as tracking bugs, implementing wikis and managing tasks. GitHub was founded on February 8, 2008 (11 years ago) and its headquarters were found in San Diego, California.
